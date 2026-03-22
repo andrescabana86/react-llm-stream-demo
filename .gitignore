@@ -1,0 +1,22 @@
+# Vite defaults
+node_modules
+dist
+dist-ssr
+*.local
+
+# AI tool configuration disabled for security reasons
+.claude
+.claude/
+CLAUDE.md
+AGENTS.md
+AGENTS/
+.cursor
+.cursor/
+.cursorignore
+.cursorules
+.aider*
+.copilot
+.github/copilot-instructions.md
+copilot-instructions.md
+.windsurfrules
+.codeiumignore
