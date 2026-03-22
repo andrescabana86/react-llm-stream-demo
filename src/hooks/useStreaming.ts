@@ -19,7 +19,7 @@ export interface UseStreamingReturn {
 //   onChunk(chunk)  → call for each chunk received from your data source
 //   stop()          → call when the stream ends
 //
-// The caller decides the data source (Web Worker, fetch SSE, WebSocket, etc.)
+// The caller decides the data source (fetch SSE, WebSocket, etc.)
 // This hook only handles how text gets rendered.
 export const useStreaming = (): UseStreamingReturn => {
   // The only React state in this hook.
