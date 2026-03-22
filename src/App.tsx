@@ -122,7 +122,7 @@ const App = () => {
       <header className="header">
         <h1>React LLM Stream Demo</h1>
         <p className="subtitle">
-          Streaming without re-renders — ~5 re-renders per exchange, regardless
+          Streaming without re-renders — ~4 re-renders per exchange, regardless
           of response length
         </p>
       </header>
